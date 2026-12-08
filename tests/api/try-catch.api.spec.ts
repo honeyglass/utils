@@ -1,10 +1,10 @@
 /**
  * What `$try`, `trySync$` and `anyError` answer a caller, read through '@honeyglass/utils/ts'.
  *
- * The first block came from stamina's 'tests/unit/try-catch.spec.ts', with `tryCatch` renamed to
- * `$try`: one case per path through it, and one line that only compiles while the union still
- * discriminates, the property its callers lean on.
- * One case expects otherwise than in stamina: a thrown value that is no Error now arrives as the
+ * The first block came from another repository's 'tests/unit/try-catch.spec.ts', with `tryCatch`
+ * renamed to `$try`: one case per path through it, and one line that only compiles while the
+ * union still discriminates, the property its callers lean on.
+ * One case expects otherwise than there: a thrown value that is no Error now arrives as the
  * cause of an Error, since `$try` wraps it.
  * Run with `pnpm test`, which runs the built package as a project that installs it.
  */
