@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@types/node": "24.19.5",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "prettier": "3.10.3",
     "tstyche": "7.2.5",
     "typescript": "npm:@typescript/typescript6@6.0.2",
